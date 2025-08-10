@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+backend/.venv/
+backend/reports/
+node_modules/
+web/node_modules/
+web/dist/
+.idea/
+.vscode/
